@@ -1,3 +1,4 @@
+```sh
     1  git push
     2  history -a;  cp -v ~/.bash_history /c/Users/marti/OneDrive/git-bash-dotfiles/.bash_history; history
     3  cd
@@ -2715,3 +2716,4 @@
  2715  history
  2716  history  >history.txt
  2717  history  >history.md
+```
